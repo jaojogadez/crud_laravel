@@ -81,13 +81,13 @@ A entidade principal é `Gasto`, com os seguintes atributos:
 ### 2. Clonar o repositório
 
 ```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git clone https://github.com/jaojogadez/crud_laravel.git
 ```
 
 Entre na pasta do projeto:
 
 ```bash
-cd SEU-REPOSITORIO
+cd crud_laravel
 ```
 
 ### 3. Instalar as dependências
@@ -149,6 +149,10 @@ A listagem de gastos estará disponível em:
 ```text
 http://127.0.0.1:8000/gastos
 ```
+
+## Testes
+
+Após configurar o ambiente, execute `php artisan test` para rodar a suíte disponível.
 
 ## Autor
 
